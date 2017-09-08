@@ -1,0 +1,3 @@
+### 1) Update and upload new manual
+### 2) Upload code for loading engines for Neuralynx and OpenEphys files
+### 3) Incorporate Wavelets and SPC into spike features and clustering algorithms, respectively 
